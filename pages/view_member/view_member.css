@@ -1,7 +1,7 @@
 .frameMember {
     display: flex;
     flex-direction: column;
-    margin: 9rem 10rem;
+    margin: 20%;
     background: #97a6e445;
     border-radius: 20px;
     padding: 2rem;
@@ -11,13 +11,14 @@
 .toppicViewMember{
     display: flex;
     gap: 2rem;
-
+    margin: 5%;
 }
 
 .toppicViewMember p{
     color: #ffff;
     margin: 0;
 }
+
 
 .toppicViewMember .toppicImg{
     margin-top: 1rem;
@@ -37,6 +38,7 @@
     gap: 5%;
     flex-wrap: wrap;
     justify-content: center;
+    margin: 0px;
 }
 
 .Vmember:hover{
@@ -111,7 +113,7 @@
     text-align:left ;
 }
 
-@media (max-width: 1500px){
+@media (max-width: 1700px){
     .Vmember{
         width: 350px;
     }
@@ -127,13 +129,17 @@
     }
 }
 
-@media (max-width: 1217px){
+@media (max-width: 1327px){
+    .toppicViewMember{
+        flex-direction: column;
+        align-items: center;
+    }
     .Vmember{
         width: 300px;
     }
 }
 
-@media (max-width: 1160px){
+@media (max-width: 1265px){
     .toppicViewMember{
         flex-direction: column;
         align-items: center;
@@ -153,7 +159,7 @@
     }
 
     .Vmember{
-        width: 300px;
+        width: 500px;
     }
 
 }
@@ -164,7 +170,7 @@
     }
 
     .Vmember{
-        width: 100%;
+        width: 400px;
     }
 
 }
@@ -174,16 +180,24 @@
         width: 12rem;
         height: 12rem;
     }
+
+    .Vmember{
+        width: 320px;
+    }
 }
 
 @media (max-width: 770px){
+    .frameMember{
+        min-width: 380px;
+    }
+
     .groupMember{
         place-items: start;
     }
 
 
     .Vmember{
-        width: 100%;
+        width: 300px;
     }
 
 }
