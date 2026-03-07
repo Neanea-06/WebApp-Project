@@ -8,7 +8,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
+  gap: 40px;
 }
 
 .search_main {
@@ -88,34 +88,14 @@ body {
 }
 
 .add-post button:hover {
-    background-color: #444;
+  background-color: #444;
 }
 
 #all-post {
   width: 90vw;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(350px, 600px)); 
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 30px;
-  justify-content: center; 
   margin-bottom: 200px;
-}
-
-@media (max-width: 1400px) {
-  #all-post {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 768px) {
-  #all-post {
-    grid-template-columns: 1fr;
-    width: 95vw;
-  }
-}
-
-@media (max-width: 450px) {
-  #all-post {
-    grid-template-columns: 1fr;
-    width: 95vw;
-  }
 }

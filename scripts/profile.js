@@ -118,6 +118,7 @@ function setData(){
     document.querySelector("#Email").value = user.email
     document.querySelector("#Phone").value = user.phone
     document.querySelector("#About").textContent = user.about
+    document.querySelector("#About").value = user.about
 
     const starContainer = document.querySelector("#star");
 
