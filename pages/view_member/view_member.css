@@ -110,7 +110,7 @@
 }
 
 .descriptionToppic{
-    text-align:left ;
+    text-align: left;
 }
 
 @media (max-width: 1700px){
@@ -164,7 +164,7 @@
 
 }
 
-@media (max-width: 1150px){
+@media (max-width: 1154px){
     .groupMember{
         place-items: start;
     }
@@ -173,6 +173,18 @@
         width: 400px;
     }
 
+}
+
+@media (max-width: 1104px){
+    .Vmember{
+        width: 275px;
+    }
+}
+
+@media (max-width: 1092px){
+    .Vmember{
+        width: 100%;
+    }
 }
 
 @media (max-width: 850px){
