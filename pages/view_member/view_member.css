@@ -34,7 +34,7 @@
 
 .groupMember{
     display: flex;
-    gap: 1rem;
+    gap: 5%;
     flex-wrap: wrap;
     justify-content: center;
 }
@@ -42,6 +42,14 @@
 .Vmember:hover{
     transform: translateY(-8px); 
 
+}
+
+.stars{
+    display: flex;
+}
+
+#star{
+    display: flex;
 }
 
 .Vowner{
