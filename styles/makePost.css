@@ -26,6 +26,7 @@ body {
     cursor: pointer;
     overflow: hidden;
     position: relative;
+    margin-top: 5px;
 }
 
 .upload-box2 {
@@ -38,12 +39,14 @@ body {
     cursor: pointer;
     overflow: hidden;
     position: relative;
+    margin-top: 5px;
 }
 
 .upload-box img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    margin-top: 5px;
 }
 
 .plus {
@@ -58,9 +61,9 @@ body {
 .uploadQrBtn{
   display:inline-block;
   padding:10px 18px;
-  background:#5A68FF;
+  background:#5a68ff80;
   color:white;
-  border-radius:8px;
+  border-radius: 20px;
   cursor:pointer;
   font-weight:60;
   margin-top: 15px;
@@ -74,12 +77,24 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    border: solid black 2px;
-    border-radius: 20px 20px;
-    background-color: #2c2c2c;
+    border: solid rgba(255, 255, 255, 0.317) 1px;
+    border-radius: 10px;
+    background-color: #22224d;
     color: white;
-    padding: 1%;
+    padding: 2%;
+    box-shadow: rgba(64, 37, 163, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 15px -3px, rgba(159, 178, 255, 0.727) 0px 2px 4px 0px inset;
 }
+
+#boxMakePost h1{
+    text-shadow: 0 0px 25px #5A68FF;
+}
+
+#boxMakePost h3{
+    text-shadow: 0 0px 25px #5A68FF;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
 
 .layoutMakePost{
     display: grid;
@@ -95,15 +110,18 @@ body {
 }
 
 .fillInput2MakePost input{
-    background-color: #131313;
-    border: solid black 1px;
+    background-color: #97a6e445;
+    border: solid rgba(161, 157, 172, 0.388) 1px;
+    border-radius: 10px;
     height: 10%;
     color: white;
+    
 }
 
 .fillInput2MakePost textarea{
-    background-color: #131313;
-    border: solid black 1px;
+    background-color: #97a6e445;
+    border: solid rgba(161, 157, 172, 0.388) 1px;
+    border-radius: 10px;
     height: 50%;
     resize: none; 
     color: white;
@@ -116,13 +134,32 @@ body {
 .layoutMakePost div div select{
     margin-left: 2%;
     width: 50%;
-    background-color: #131313;
-    border: solid black 1px;
+    background-color: #9b97e445;
+    border: solid rgba(161, 157, 172, 0.388) 1px;
+    border-radius: 10px;
     color: white;
 }
 
 .layoutMakePost div div {
-    margin-top: 10%;
+    margin-top: 10px;
+    gap: 5px;
+}
+
+.totalMembers{
+    display: flex;
+}
+
+.totalMembers p{
+    margin-top: 0px;
+}
+
+.totalMembers input{
+    height: 15%;
+    margin-right: 5px;
+    background-color: #97a6e445;
+    border: solid rgba(161, 157, 172, 0.388) 1px;
+    border-radius: 5px;
+    color: white;
 }
 
 .footerMakePost{
@@ -135,17 +172,27 @@ body {
 
 #backMakePost{
     padding: 1%;
-    font-size: 18px;
-    border: solid black 2px;
+    font-size: 16px;
+    border: solid rgba(0, 0, 0, 0) 2px;
     border-radius: 20px 20px;
     padding-inline: 2%;
+    color: #5A68FF;
+    transition: 0.3s ease;
 }
+
 #submitMakePost{
     padding: 1%;
     padding-inline: 2%;
-    font-size: 18px;
+    font-size: 16px;
     background-color: #5A68FF;
-    border: solid black 2px;
-    border-radius: 20px 20px;
-    
+    color: white;
+    border-radius: 30px;
+    transition: 0.3s ease;
+    box-shadow: 0 10px 25px rgba(91,124,250,0.3);
+    border: solid rgba(0, 0, 0, 0) 2px;
+    transition: 0.3s ease;
+}
+
+#submitMakePost:hover {
+    transform: translateY(-3px);
 }

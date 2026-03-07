@@ -7,10 +7,10 @@
     background:
         radial-gradient(circle at 75% 50%, rgba(72, 92, 200, 0.45), transparent 45%),
         linear-gradient(90deg,
-            #0d0a3a 0%,
-            #120f4d 55%,
-            #191670 85%,
-            #0f1450 100%);
+            #2d319f 10%,
+            #1f31a9 55%,
+            #394cd9 85%,
+            #214abd 100%);
     position: fixed;
     flex-direction: column;
     right: 0px;
@@ -46,7 +46,7 @@
     align-items: center;
     animation: slideDown 0.3s ease forwards;
     border-radius: 3%;
-    background-color: #8b8b8b3b;
+    background-color: #8b8b8b3e;
 }
 
 .divImgNotification {
@@ -103,12 +103,13 @@
 }
 
 .reviewBox {
-    background: #333;
+    background-color: #22224d;
+    box-shadow: rgba(64, 37, 163, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 15px -3px, rgba(159, 178, 255, 0.727) 0px 2px 4px 0px inset;
     padding: 25px;
     border-radius: 10px;
     text-align: center;
     color: white;
-    border: solid black 2px;
+    border: solid rgba(0, 0, 0, 0) 1px;
 }
 
 .reviewBox h2{
@@ -116,14 +117,22 @@
 }
 
 #submitReview{
-    padding: 2%;
+    padding: 3% 10%;
     padding-inline: 5%;
-    font-size: 18px;
+    font-size: 15px;
     background-color: #5A68FF;
-    border: solid black 2px;
+    color: white;
+    border: solid rgba(0, 0, 0, 0) 2px;
     border-radius: 20px 20px; 
-    margin-top: 15px;   
+    margin-top: 15px;
+    box-shadow: 0 10px 25px rgba(91,124,250,0.3);
+    transition: 0.3s ease;
+}   
+
+#submitReview:hover {
+    transform: translateY(-3px);
 }
+
 
 .stars span {
     font-size: 30px;

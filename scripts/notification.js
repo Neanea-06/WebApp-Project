@@ -9,7 +9,7 @@ export function handleNotification() {
     const mockNoti = [
     {
         type: "approved",
-        href: "https://cdn-icons-png.freepik.com/256/845/845646.png",
+        href: "../../assets/check.png",
         title: "คุณได้รับการอนุมัติแล้ว",
         time: "Tue Mar 03 2026 20:08:20",
         detail: "คุณได้รับการอนุมัติจากกลุ่ม การ์ดหล่อกว่าณัฐ",
@@ -17,21 +17,21 @@ export function handleNotification() {
     },
     {
         type: "review",
-        href: "https://png.pngtree.com/png-clipart/20221206/ourmid/pngtree-yellow-star-3d-icon-png-image_6511591.png",
+        href: "../../assets/star.png",
         title: "โปรดรีวิวกิจกรรม",
         time: "Tue Mar 03 2026 20:08:20",
         detail: "ให้คะแนนกิจกรรม การ์ดสุดหล่อ"
     },
     {
         type: "normal",
-        href: "https://png.pngtree.com/png-vector/20250904/ourmid/pngtree-wrong-red-false-icon-x-vector-png-image_17366476.webp",
+        href: "../../assets/close (1).png",
         title: "คำขอของคุณถูกปฏิเสธ",
         time: "Tue Mar 03 2026 20:08:20",
         detail: "คำขอของคุณถูกปฏิเสธจากกลุ่ม การ์ดสุดหล่อ"
     },
     {
         type: "approved",
-        href: "https://cdn-icons-png.freepik.com/256/845/845646.png",
+        href: "../../assets/check.png",
         title: "คุณได้รับการอนุมัติแล้ว",
         time: "Tue Mar 03 2026 20:08:20",
         detail: "คุณได้รับการอนุมัติจากกลุ่ม การ์ดหล่อกว่าณัฐ",

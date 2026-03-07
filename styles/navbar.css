@@ -8,14 +8,20 @@ body {
 }
 
 .navbar {
-  background-color: #0b092b;
+  background: 
+        radial-gradient(circle at 75% 50%, rgba(91,124,250,0.4), transparent 40%),
+        linear-gradient(90deg, #12002b 0%, #1b1464 40%, #1f2b8f 70%, #273a86 100%);
   color: white;
   padding: 1rem 2rem;
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
+  padding-right: 10%;
+  padding-left: 10%;
+  padding-bottom: 3px;
   z-index: 100;
+  box-shadow: rgba(64, 37, 163, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 15px -3px, rgba(159, 178, 255, 0.727) 0px 2px 4px 0px inset;
 }
 
 .container {
@@ -27,8 +33,12 @@ body {
 }
 
 .logo a img{
-  width: 60px;
-  height: 60px;
+  width: 80px;
+  height: 80px;
+}
+
+.logo a{
+  height: 1px;
 }
 
 .nav-links {

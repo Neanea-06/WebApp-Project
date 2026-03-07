@@ -49,6 +49,15 @@ export function haddleMakePost(){
                     <div class="upload-box2" id="addQuestion">
                         <span class="plus" id="plus">+</span>
                     </div>
+                    <div>
+                        <h3>Total members</h3>
+                        <div class="totalMembers">
+                            <p>Min</p>
+                            <input type="number" id="minMembers" min="1" max="100" step="1" value="1">
+                            <p>Max</p>
+                            <input type="number" id="maxMembers" min="1" max="100" step="1" value="100">
+                        </div>
+                    </div>
                 </div>
                 <div class="fillInput2MakePost">
                     <h3>Title</h3>
@@ -68,6 +77,28 @@ export function haddleMakePost(){
             </div>
             <div class=addQuestionContainer id="addQuestionContainer">
         </form>`
+
+        const minMember = document.getElementById("minMembers")
+        const maxMember = document.getElementById("maxMembers")
+        minMember.addEventListener("change", () => {
+            const min = parseInt(minMember.value);
+            const max = parseInt(maxMember.value);
+                
+            if (max && min > max) {
+                    alert("Min members cannot be greater than Max members");
+                    minMember.value = "";
+                }
+        });
+        
+            maxMember.addEventListener("change", () => {
+                const min = parseInt(minMember.value);
+                const max = parseInt(maxMember.value);
+            
+                if (min && max < min) {
+                    alert("Max members cannot be less than Min members");
+                    maxMember.value = "";
+                }
+        });
 
         const inputQR = document.getElementById("qrInput")
         const label = document.querySelector(".uploadQrBtn")
@@ -105,6 +136,8 @@ export function haddleMakePost(){
         uploadBox.addEventListener('click', () => {
             fileInput.click();
         });
+
+        
 
         fileInput.addEventListener('change', () => {
             const file = fileInput.files[0];

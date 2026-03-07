@@ -30,7 +30,7 @@ export function generatedNavbar(isLogin) {
                 <div class="container">
                     <div class="logo">
                         <a href="../main/main.html">
-                            <img src="https://lh3.googleusercontent.com/d/1WYLZOzQQMg7YrPJY8_3AeAsmc5JWCE0Z" alt="Logo">
+                            <img src="../../assets/joy.png" alt="Logo">
                         </a>
                     </div>
                     <input type="checkbox" id="check_nav">
@@ -65,7 +65,7 @@ export function generatedNavbar(isLogin) {
         <div class="container">
             <div class="logo">  
                 <a href="../main_guest/main_guest.html">
-                    <img src="https://lh3.googleusercontent.com/d/1WYLZOzQQMg7YrPJY8_3AeAsmc5JWCE0Z" alt="Logo">
+                    <img src="../../assets/joy.png" alt="Logo">
                 </a>
             </div>
             <input type="checkbox" id="check_nav">
