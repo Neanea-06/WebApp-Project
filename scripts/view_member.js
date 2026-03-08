@@ -1,49 +1,37 @@
 function generate_member(name, rating, tel, email, img, type) {
-    const memberBlock = document.createElement('div');
+    const wrapper = document.createElement('div');
+    const className = (type === 'owner') ? "Vowner" : "Vmember";
     const Name = "Name: " + name;
     const Rating = "Rating: " + rating;
     const Tel = "Tel: " + tel;
     const Email = "Email: " + email;
-    memberBlock.innerHTML = `
-        <div class="Vmember">
+    wrapper.innerHTML = `
+        <div class="${className}">
             <img src="${img}" alt="${name}">
             <div class="member-detail">
                 <p class="memberName">${Name}</p>
                 <div class="stars">
-                    <div id="star"></div>
+                    <p class="rating">${Rating}</p>
+                    <p>‎ ‎ </p>
+                    <div class="star-container"></div> 
                 </div>
                 <p class="tel">${Tel}</p>
                 <p class="email">${Email}</p>
             </div>
         </div>
     `;
-    // ownerBlock = `
-    //     <div class="Vowner">
-    //         <img src="${img}" alt="${name}">
-    //         <div class="member-detail">
-    //             <p class="memberName">${Name}</p>
-    //             <div>
-    //                 <p class="rating">${Rating}</p>
-    //                 <div id="star"></div>
-    //             </div>
-    //             <p class="tel">${Tel}</p>
-    //             <p class="email">${Email}</p>
-    //         </div>
-    //     </div>
-    // `;
 
-    const starContainer = memberBlock.querySelector("#star");
+    const starContainer = wrapper.querySelector(".star-container");
     starContainer.innerHTML = "";
 
     for (let i = 1; i <= 5; i++) {
         const p = document.createElement("p");
-        p.id = `po${i}`;
+        p.style.display = "inline-block";
         p.innerHTML = "&#9733;";
         
         if (i <= rating) {
             p.style.color = "#ffcc00";
         } else if (i - 0.5 <= rating) {
-
             p.style.color = "#ffcc00"; 
             p.style.opacity = "0.5"; 
         } else {
@@ -53,8 +41,8 @@ function generate_member(name, rating, tel, email, img, type) {
         starContainer.appendChild(p);
     }
 
-    return memberBlock;
-    
+    // 4. ส่งค่ากลับเป็น Element (ถ้าใช้ innerHTML ตอนแสดงผล ให้ส่ง .innerHTML หรือ .firstChild)
+    return wrapper.innerHTML; 
 }
 
 export function gendataFromBackend(){
@@ -116,10 +104,14 @@ export function gendataFromBackend(){
         size: "3-5",
     };
 
+    let groupMember = "";
+
     for (let i of mock_data_nut.members){
-        document.querySelector('.groupMember').appendChild(generate_member(i.username, i.rating, i.phone, i.email, i.image, "mem"))
+        groupMember += generate_member(i.username, i.rating, i.phone, i.email, i.image, "mem")
     }
-    document.querySelector('.Owner').appendChild(generate_member(mock_data_nut.owner.username, mock_data_nut.owner.rating, mock_data_nut.owner.phone, mock_data_nut.owner.email, mock_data_nut.owner.image, "owner"));
-    
+    document.querySelector('.Owner').innerHTML = generate_member(mock_data_nut.owner.username, mock_data_nut.owner.rating, mock_data_nut.owner.phone, mock_data_nut.owner.email, mock_data_nut.owner.image, "owner");
+    document.querySelector('.groupMember').innerHTML = groupMember;
 }
 
+
+gendataFromBackend()
