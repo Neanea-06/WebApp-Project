@@ -1,4 +1,4 @@
-export function myEnrolledCard({ title, description, image, owner, members, category, size, now, max }) {
+export function myEnrolledCard({ title, description, image, owner, members,candidates, category, size, now, max }) {
 
   if (!document.getElementById("myPost-style")) {
     const link = document.createElement("link");
@@ -21,7 +21,7 @@ export function myEnrolledCard({ title, description, image, owner, members, cate
 
           <div class="card-header">
               <h2>${title}</h2>
-              <span class="badge">${now}/${max}</span>
+              <span class="badge">${members.length || candidates.length}/${max}</span>
           </div>
 
           <p class="card-desc">
@@ -36,7 +36,7 @@ export function myEnrolledCard({ title, description, image, owner, members, cate
               </div>
             </div>
             <div>
-              <span>Other members</span>
+              <span class="text-member"></span>
               <div class="avatars members-avatar">
               </div>
             </div>
@@ -56,35 +56,47 @@ export function myEnrolledCard({ title, description, image, owner, members, cate
   `;
   const membersContainer = card.querySelector(".members-avatar");
   const displayLimit = 4;
-  if (members.length >= 5) {
-    for (let i = 0;i < displayLimit;i++) {
-      const img = document.createElement('img');
-      img.src = members[i];
-      img.title = members[i];
-      membersContainer.appendChild(img);
-    }
-    const remaining = document.createElement('div');
-    remaining.innerText=`+${members.length - displayLimit}`
-    remaining.className="member-remaining"
-    membersContainer.appendChild(remaining);
-  }else {
-    for (const member of members)  {
-      const img = document.createElement('img');
-      img.src = member;
-      img.title = member;
-      membersContainer.appendChild(img);
-    }
-  };
+  if (members.length) {
+    const showBtn = card.querySelector(".btn");
+    showBtn.innerHTML = `
+     <button class="btn-view">View Post</button> 
+    `
+    card.querySelector(".text-member").textContent = "Other members"
+    if (members.length >= 5) {
+      for (let i = 0;i < displayLimit;i++) {
+        const a = document.createElement('a');
+        const img = document.createElement('img');
+        img.src = members[i];
+        a.href = "https://www.google.com";
+        a.appendChild(img);
+        membersContainer.appendChild(a);
+      }
+      const remaining = document.createElement('div');
+      remaining.innerText=`+${members.length - displayLimit}`
+      remaining.className="member-remaining"
+      membersContainer.appendChild(remaining);
+    } else {
+      for (const member of members)  {
+        const a = document.createElement('a');
+        const img = document.createElement('img');
+        img.src = member;
+        a.href = "https://www.google.com";
+        a.appendChild(img);
+        membersContainer.appendChild(a);
+      }
+    };
+  } 
   
   const badgeElement = card.querySelector(".badge");
-  if (now < max) {
+  if (members.length) {
+    badgeElement.style.backgroundColor = "#38be34";
+  } else   if (members.length || candidates.length < max) {
     badgeElement.style.backgroundColor = "#5b6cff";
   } else {
     badgeElement.style.backgroundColor = "#ff4d4d";
   }
   const button = card.querySelector(".btn-enroll")
 
-  console.log(`Card: ${title} | Width: ${card.offsetWidth}px`);
   
   return card;
 }

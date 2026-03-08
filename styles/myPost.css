@@ -48,7 +48,7 @@
     display:flex;
     justify-content:space-between;
     align-items:flex-start;
-    gap:12px;
+    gap:10px;
 }
 
 .card-header h2{
@@ -67,7 +67,7 @@
 }
 
 .card-desc{
-    margin:0;
+    margin:-15px 0px 0px 0px;
     font-size:14px;
     color:#cfcfcf;
     line-height:1.4;
@@ -82,6 +82,7 @@
     flex-direction:column;
     gap:12px;
     font-size:12px;
+    padding-top: 5px;
 }
 
 .card-members > div{
@@ -157,8 +158,22 @@
     gap: 6px;
 }
 
-.btn-select, .btn-enroll{
-    background:linear-gradient(90deg,#4f63ff,#4f63ff);
+.btn-select,.btn-finish{
+    background-color: #4f63ff;
+    border:none;
+    padding:10px 26px;
+
+    border-radius:20px;
+    color:white;
+    font-size:14px;
+
+    cursor:pointer;
+    transition:0.2s;
+    white-space:nowrap;
+}
+
+.btn-view{
+    background-color: #38be34;
     border:none;
     padding:10px 26px;
 
@@ -172,7 +187,7 @@
 }
 
 .btn-cancle{
-    background:linear-gradient(90deg,#FF5A5D,#FF5A5D);
+    background-color: #FF5A5D;
     border:none;
     padding:10px 26px;
 
