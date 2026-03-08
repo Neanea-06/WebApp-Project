@@ -134,19 +134,19 @@
 }
 
 
-.stars span {
+.review-stars span {
     font-size: 30px;
     cursor: pointer;
 }
 
-.stars span {
+.review-stars span {
     font-size: 32px;
     cursor: pointer;
     color: white;
     transition: 0.2s;
 }
 
-.stars span.active {
+.review-stars span.active {
     color: rgb(145, 167, 255);
     text-shadow: 0 0px 25px #5A68FF;
     font-weight: 700;
