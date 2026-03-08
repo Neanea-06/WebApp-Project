@@ -12,7 +12,7 @@
 .toppicViewMember{
     display: flex;
     gap: 2rem;
-
+    justify-content: center
 }
 
 .toppicViewMember p{
