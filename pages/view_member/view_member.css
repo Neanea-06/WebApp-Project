@@ -9,18 +9,18 @@
     box-shadow: -2px 1px 7px 7px rgba(49, 47, 47, 0.171), rgba(169, 169, 169, 0.526) 0px 2px 4px 0px inset;
 }
 
-.toppicViewMember{
+.topicViewMember{
     display: flex;
     gap: 2rem;
 
 }
 
-.toppicViewMember p{
+.topicViewMember p{
     color: #ffff;
     margin: 0;
 }
 
-.toppicViewMember .toppicImg{
+.topicViewMember .topicImg{
     margin-top: 1rem;
     width: 20rem;
     height: 20rem;
@@ -28,7 +28,7 @@
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
 }
 
-.toppicViewMember h1{
+.topicViewMember h1{
     color: #ffff;
     text-shadow: 0 0px 25px #5A68FF;
 }
@@ -67,7 +67,7 @@
 }
 
 .Vmember{
-    width: 425px;
+    width: 100%;
     display: flex;
     gap: 1rem;
     margin-top: 0.5rem  ;
@@ -88,7 +88,7 @@
     box-shadow: rgba(42, 22, 113, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(169, 169, 169, 0.2) 0px 2px 4px 0px inset;
 }
 
-.subToppic{
+.subTopic{
     text-align: center;
     color: #ffff;
     text-shadow: 0 0px 25px #5A68FF;
@@ -100,7 +100,7 @@
     color: #ffff;
 }
 
-.descriptionToppic{
+.descriptionTopic{
     text-align:left ;
 }
 
@@ -131,16 +131,16 @@
 }
 
 @media (max-width: 1160px){
-    .toppicViewMember{
+    .topicViewMember{
         flex-direction: column;
         align-items: center;
     }
 
-    .subToppic h1{
+    .subTopic h1{
         text-align: start;
     }
 
-    .toppicViewMember .toppicImg{
+    .topicViewMember .topicImg{
         width: 15rem;
         height: 15rem;
     }
@@ -179,7 +179,7 @@
 }
 
 @media (max-width: 850px){
-    .toppicViewMember .toppicImg{
+    .topicViewMember .topicImg{
         width: 12rem;
         height: 12rem;
     }

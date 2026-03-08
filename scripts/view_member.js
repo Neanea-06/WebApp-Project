@@ -41,11 +41,11 @@ function generate_member(name, rating, tel, email, img, type) {
         starContainer.appendChild(p);
     }
 
-    // 4. ส่งค่ากลับเป็น Element (ถ้าใช้ innerHTML ตอนแสดงผล ให้ส่ง .innerHTML หรือ .firstChild)
     return wrapper.innerHTML; 
 }
 
 export function gendataFromBackend(){
+
     const mock_data_nut = {
         title: "คนบ้า",
         description: "รับสมาชิกอยู่ กทถึง 4 คน แต่รอฟฟตได้เป็นนายกก่อนนะ อุอิ",
@@ -103,8 +103,12 @@ export function gendataFromBackend(){
         category: "Sport",
         size: "3-5",
     };
-
+    
     let groupMember = "";
+
+    document.querySelector(".titleTopic").textContent = mock_data_nut.title;
+    document.querySelector(".descriptionTopic").textContent = mock_data_nut.description;
+    document.querySelector(".topicImg").src = mock_data_nut.image
 
     for (let i of mock_data_nut.members){
         groupMember += generate_member(i.username, i.rating, i.phone, i.email, i.image, "mem")
@@ -112,6 +116,3 @@ export function gendataFromBackend(){
     document.querySelector('.Owner').innerHTML = generate_member(mock_data_nut.owner.username, mock_data_nut.owner.rating, mock_data_nut.owner.phone, mock_data_nut.owner.email, mock_data_nut.owner.image, "owner");
     document.querySelector('.groupMember').innerHTML = groupMember;
 }
-
-
-gendataFromBackend()
