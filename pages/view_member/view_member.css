@@ -1,4 +1,5 @@
 .frameMember {
+    overflow-x: auto;
     display: flex;
     flex-direction: column;
     margin: 9rem 10rem;
@@ -181,6 +182,13 @@
     .toppicViewMember .toppicImg{
         width: 12rem;
         height: 12rem;
+    }
+    
+}
+
+@media (max-width: 750px){
+    .frameMember{
+        margin: 6rem 0rem 0rem 0rem;
     }
     
 }
